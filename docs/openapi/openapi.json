@@ -7317,7 +7317,7 @@
         ],
         "summary": "Handle Streamable Http",
         "description": "Streamable HTTP endpoint for MCP clients that support the new transport.",
-        "operationId": "handle_streamable_http_api_mcp_streamable__delete",
+        "operationId": "handle_streamable_http_api_mcp_streamable__post",
         "responses": {
           "200": {
             "description": "Successful Response"
@@ -7341,7 +7341,7 @@
         ],
         "summary": "Handle Streamable Http",
         "description": "Streamable HTTP endpoint for MCP clients that support the new transport.",
-        "operationId": "handle_streamable_http_api_mcp_streamable__delete",
+        "operationId": "handle_streamable_http_api_mcp_streamable__post",
         "responses": {
           "200": {
             "description": "Successful Response"
@@ -7365,7 +7365,7 @@
         ],
         "summary": "Handle Streamable Http",
         "description": "Streamable HTTP endpoint for MCP clients that support the new transport.",
-        "operationId": "handle_streamable_http_api_mcp_streamable__delete",
+        "operationId": "handle_streamable_http_api_mcp_streamable__post",
         "responses": {
           "200": {
             "description": "Successful Response"
@@ -7391,7 +7391,7 @@
         ],
         "summary": "Handle Streamable Http",
         "description": "Streamable HTTP endpoint for MCP clients that support the new transport.",
-        "operationId": "handle_streamable_http_api_mcp_streamable_delete",
+        "operationId": "handle_streamable_http_api_mcp_streamable_post",
         "responses": {
           "200": {
             "description": "Successful Response"
@@ -7415,7 +7415,7 @@
         ],
         "summary": "Handle Streamable Http",
         "description": "Streamable HTTP endpoint for MCP clients that support the new transport.",
-        "operationId": "handle_streamable_http_api_mcp_streamable_delete",
+        "operationId": "handle_streamable_http_api_mcp_streamable_post",
         "responses": {
           "200": {
             "description": "Successful Response"
@@ -7439,7 +7439,7 @@
         ],
         "summary": "Handle Streamable Http",
         "description": "Streamable HTTP endpoint for MCP clients that support the new transport.",
-        "operationId": "handle_streamable_http_api_mcp_streamable_delete",
+        "operationId": "handle_streamable_http_api_mcp_streamable_post",
         "responses": {
           "200": {
             "description": "Successful Response"
